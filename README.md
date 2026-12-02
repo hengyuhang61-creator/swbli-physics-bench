@@ -1,5 +1,7 @@
 # SWBLI Physics Bench
 
+> **Maintenance status: retired (2026-12-02).** This historical repository is preserved for citation. The complete bench has been integrated and verified in [MachAtlas/bench](https://github.com/hengyuhang61-creator/machatlas/tree/main/bench). Use that maintained entrypoint for new work.
+
 **Moving the same 3 mm evaluation band changes the model ranking.** At the Mach 2.5 cone's FUN3D station at x = 482.60 mm, SST-Vm has the lower absolute band-mean velocity bias over y = 1.5–4.5 mm (0.05982 vs 0.09633). SA leads over y = 12–15 mm (0.00740 vs 0.00796). These are errors in published, normalized velocity columns. The outer-band margin is small and the archive supplies no paired uncertainty estimate for the ranking.
 
 ![Mach 2.5 radial-window reversal, wall-pressure comparison, and Cf-derived separated extent](results/m25/m25.png)
